@@ -1,0 +1,129 @@
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body{
+    width: 100%; height: 100dvh; color: #fff;
+    overflow: hidden; 
+}
+
+section{
+    display: flex; flex-direction: column;
+    justify-content: center; padding: 0 10%;
+    position: relative;
+    width: 100%; height: 100vh;
+    background-image: url(images/img-1.jpg);
+    background-position: center;
+    background-size: cover;
+    top: 0; left: 0;
+    transition: background-image 0.8s ease-in-out;
+}
+
+
+.info-text{
+    max-width: 28vw; 
+}
+
+h4{
+    font-weight: 800; padding-top: 0.6rem;
+    padding-bottom: 1.2rem;
+}
+
+#lorem{
+    font-size: 14px; font-weight: 400; color: #ccc;
+    padding-bottom: 1.5rem;
+}
+
+button{
+    background: transparent; color: #fff;
+    border: 1px solid #fff; font-weight: 500;
+    font-size: 10px; width: 160px;
+    padding: 8px; letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+button:hover{
+    background: #ccc; color: #000; border: 1px solid #fff;
+    transform: scale(1.1);
+}
+
+.slide-number{
+    display: flex; flex-direction: row;
+    align-items: center; gap: 6px;
+}
+
+.slide-number p{
+    font-size: 1rem; color: #fff;
+}
+/* ARROWS */
+.arrows{
+    display: flex; flex-direction: row;
+    align-items: center; justify-content: space-between;
+    width: 100%;
+
+}
+
+.arrows a{
+    color: #fff; font-size: 18px;
+    padding: 3px; position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    transition: all 0.3s;
+}
+
+.arrows a:hover{
+    transform: translateY(-15px);
+    font-size: 20px;
+}
+
+#left-arrow{
+    left: 3vw;
+}
+
+#right-arrow{
+    right: 3vw;
+}
+
+/* BOTTOM BAR */
+.bottom-bar{    
+    text-align: center;
+    position: absolute; bottom: 8%;
+    
+    display: flex; flex-direction: row;
+    width: 80%;
+
+}
+
+.bottom-bar a{
+    color: #ccc; font-weight: 400; 
+    text-decoration: none;
+    max-width: 13rem;
+    flex: 1;
+}
+
+.active{
+    color: #fff; font-weight: 500;
+    border-bottom: 1px solid #fff;
+    z-index: 10; padding-bottom: 1rem;
+}
+
+@media (max-width: 767px){
+    section{
+        min-width: 100%;
+        min-height: 100%;
+        background-position: center;
+        padding: 5% 5%;
+    }
+    .info-text{
+        max-width: 60vw; padding-top: 2rem;
+    }
+
+    .bottom-bar{
+        width: 100%;
+    }
+
+    .bottom-bar a{
+        font-size: 12px; 
+    }
+}
